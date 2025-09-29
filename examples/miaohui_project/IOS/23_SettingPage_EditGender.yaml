@@ -1,0 +1,56 @@
+desc: IOS_设置页_编辑性别
+fixture: IOSHomeSettingPage
+steps:
+  - 点击编辑按钮:
+      关键字: "Click_Element"
+      定位方式: "name"
+      目标对象: "{{NAME_edit}}"
+  - 编辑页面校验-获取实际结果:
+      关键字: "assert_expected_result"
+      定位方式: "name"
+      目标对象: "{{NAME_edittitle}}"
+  - 编辑页面校验-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_edittitle}}"
+      实际结果: "{{ReturnResult}}"
+  - 点击性别按钮:
+      关键字: "Click_Element"
+      定位方式: "name"
+      目标对象: "{{NAME_say}}"
+  - 性别弹窗校验-获取实际结果:
+      关键字: "assert_expected_result"
+      定位方式: "name"
+      目标对象: "{{NAME_saytitle}}"
+  - 性别弹窗校验-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_saytitle}}"
+      实际结果: "{{ReturnResult}}"
+  - 点选男性按钮:
+      关键字: "Click_Element"
+      定位方式: "name"
+      目标对象: "{{NAME_nan}}"
+  - 修改后校验-获取实际结果:
+      关键字: "assert_expected_result"
+      定位方式: "name"
+      目标对象: "{{NAME_nan}}"
+  - 修改后校验-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_nan}}"
+      实际结果: "{{ReturnResult}}"
+  - 点击返回按钮:
+      关键字: "Click_Element"
+      定位方式: "name"
+      目标对象: "{{NAME_aboutback}}"
+  - 首页校验-获取实际结果:
+      关键字: "assert_expected_result"
+      定位方式: "name"
+      目标对象: "{{NAME_SwitchAPP}}"
+  - 首页弹出-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_SwitchAPP}}"
+      实际结果: "{{ReturnResult}}"
+

@@ -1,0 +1,29 @@
+desc: IOS_首页_设置页跳转
+fixture: IOSHomePage
+steps:
+- 点击设置页按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_setting}}"
+- 获取设置页title实际数据:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_Optioncopy}}"
+- 设置页面title断言:
+   关键字: "assert_text_comparators"
+   op_stp: "=="
+   预期结果: "{{NAME_Optioncopy}}"
+   实际结果: "{{ReturnResult}}"
+- 点击设置页返回按钮:
+    关键字: "Click_Element"
+    定位方式: "xpath"
+    目标对象: "{{XPATH_back}}"
+- 获取首页title实际数据:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_poefile}}"
+- 首页页面title断言:
+   关键字: "assert_text_comparators"
+   op_stp: "=="
+   预期结果: "{{NAME_poefile}}"
+   实际结果: "{{ReturnResult}}"

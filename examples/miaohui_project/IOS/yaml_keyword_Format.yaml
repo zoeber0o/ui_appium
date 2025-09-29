@@ -1,0 +1,34 @@
+#点击事件
+''
+  定位方法： name\xpath\type\ios_predicate\coord
+''
+- 步骤名称:
+    关键字: "Click_Element"
+    定位方式: ""
+    目标对象: ""
+
+#获取实际数据事件
+- 步骤名称:
+    关键字: "assert_expected_result"
+    定位方式: ""
+    目标对象: ""
+
+#断言事件-text
+- 半弹窗弹出断言:
+   关键字: "assert_text_comparators"
+   op_stp: ""
+   预期结果: ""
+   实际结果: "{{ReturnResult}}"
+
+#断言事件-value
+- 半弹窗弹出断言:
+   关键字: "assert_expected_result_value"
+   op_stp: ""
+   预期结果: ""
+   实际结果: "{{ReturnResult}}"
+
+#调起、关闭app
+- 步骤名称:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{miaohui}}"

@@ -1,0 +1,254 @@
+#----------首次登陆流程--------------------------------------------------------------------------
+#流程梳理 - 同意协议弹窗
+NAME_USERAGREEMENT: "《用户协议》"
+NAME_PrivacyPolicy: "《隐私政策》"
+NAME_agree: "同意并继续"
+NAME_disagree: "不同意并退出"
+
+#性别&生日 页面
+NAME_male: "我是男生"
+NAME_female: "我是女生"
+VALUE_year1998: 'value == "1998"'
+VALUE_year2005: "2005"
+VALUE_mothe8: 'value == "8"'
+VALUE_mothe10: "10"
+VALUE_day8: 'value == "8"'
+VALUE_day10: "25"
+NAME_constellation: "你好，天蝎座！"
+NAME_genderSave: "保存"
+
+#三个引导页
+NAME_picture: "launch_guide_step_1_zh"
+NAME_next1: "guide bottom next"
+Type_next2: "XCUIElementTypeCell"
+NAME_startmiaohui: "进入妙回"
+VALUE_SwitchMethods: 'value == "请输入想要回复的内容"'
+
+#开启网络权限
+NAME_network: "设置"
+COORD_Wireles: '{"x":122,"y":443}'
+COORD_SwitchNetwork: '{"x":170,"y":263}'
+
+#键盘部署弹窗
+NAME_title: "输入法准备中..."
+
+#订阅页元素
+NAME_sub_continue1: "继续"
+NAME_subcheck: "icon noselected"
+NAME_subback: "vc back"
+NAME_subregain: "icon huifu zh"
+NAME_subsku: "vip_content_cell_background"
+NAME_subpagetitle: "成为妙会员\n你一开口，TA就上头"
+
+#同意协议弹窗
+NAME_ProtocolWindow: "会员须知"
+NAME_sub_continue2: "继续"
+COORD_buy: '{"x":191,"y":750}'
+COORD_buyback: '{"x":345,"y":424}'
+
+#试用次数弹窗
+NAME_trytitle: "试用次数已到账"
+NAME_nowClaim: "立即领取"
+
+
+#首页元素校验
+NAME_openweixin: "打开微信试试"
+
+
+# 添加妙回输入法
+NAME_setkeyboard_title: "第一步 · 添加「妙回输入法」"
+NAME_setkeyboard_button: "在设置中开启"
+COORD_keyboard: '{"x":170,"y":447}'
+COORD_openkeyboard: '{"x":319,"y":136}'
+COORD_AllowFullAccess: '{"x":320,"y":176}'
+Photos_setkeyboard: './parse/IOS_photos/keyboardtitle2.png'
+COORD_langicon: '{"x":46,"y":774}'
+NAME_langset: "Chatterly — 妙回输入法, 中文"
+
+#bundleID
+setting: "com.apple.Preferences"
+miaohui: "com.miaohui.smartkeyboard"
+
+#-------------------- 首页元素 --------------------------------------------------------------------
+#buttone
+NAME_setting: "设置"
+NAME_selectmodel: "选择大模型"
+NAME_poefile: "心动模式"
+NAME_Screenshotreply: "截屏回复"
+NAME_Recruitment: "体验官招募"
+NAME_Openweixin: "打开微信试试"
+NAME_discounts: "立享优惠"
+NAME_toast: "微信 未安装"
+
+#订阅半弹窗
+NAME_semisub_continue: "继续"
+semisub_path: "/Users/huangjiacong/Desktop/Project_appuim/ios_miaohui_porject/ios_template/semisub.png"
+NAME_vip_alert_close: "vip alert close"
+NAME_subtitle: "已阅读并同意《会员协议》和《自动续费协议》"
+NAME_buyegain: "恢复购买"
+
+
+#选择大模型半弹窗
+NAME_DeepSeek: "DeepSeek"
+NAME_doubao: "豆包"
+NAME_qianwen: "通义千问"
+NAME_modeltitle2: "选择大模型"
+
+#心动模式
+NAME_porfileback: "vc back"
+NAME_porfiletitle: "心动模式"
+
+#截屏回复半弹窗
+NAME_alertScreentitle: "添加「妙回输入法」\n截屏回复快捷指令"
+NAME_nextbutton: "添加快捷指令"
+NAME_potos_0_title: "点击「设置」中的\n辅助功能"
+NAME_potos_1: "setting_screen_shortcut_0_zh"
+NAME_potos_title: "点击「触控」"
+NAME_potos_2: "setting_screen_shortcut_1_zh"
+XPATH_potos_2: '//XCUIElementTypeApplication[@name="妙回输入法"]/XCUIElementTypeWindow[1]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[1]/XCUIElementTypeTable/XCUIElementTypeCell'
+NAME_potos_2_title: "开启「辅助触控」"
+NAME_potos_3: "setting_screen_shortcut_2_zh"
+XPATH_potos_3: '//XCUIElementTypeApplication[@name="妙回输入法"]/XCUIElementTypeWindow[1]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[1]/XCUIElementTypeTable/XCUIElementTypeCell'
+NAME_potos_4: "setting_screen_shortcut_3_zh"
+NAME_potos_4_title: "点击「自定义顶层菜单」"
+NAME_potos_5: "setting_screen_shortcut_4_zh"
+NAME_potos_5_title: "设置「个性化」小圆点"
+NAME_potos_6: "setting_screen_shortcut_5_zh"
+NAME_potos_6_title: "选择「妙回截屏回复」\n并选择「完成」"
+NAME_title_end: "做的太棒啦！\n快去试试截屏回复功能吧～"
+NAME_opensetting: "打开设置"
+NAME_openweixin2: "打开微信试试"
+tap_home: '{"x":192,"y":110}'
+
+
+#设置页返回
+XPATH_back: '//XCUIElementTypeApplication[@name="妙回输入法"]/XCUIElementTypeWindow[1]/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther/XCUIElementTypeOther[1]'
+NAME_Optioncopy: '无法在其他App切换到妙回输入法'
+
+#-------------------------------------设置页元素信息 ------------------------------------------------------
+NAME_homesetting: "设置"
+NAME_hometitle: "欢迎使用"
+#设置页选项
+NAME_SwitchAPP: "无法在其他App切换到妙回输入法"
+NAME_noundkeyboard: "没有找到键盘"
+NAME_keyboardeffect: "按键效果"
+NAME_language: "设置语言"
+NAME_emjo: "上传表情包"
+NAME_logout: "账号注销"
+NAME_share: "分享妙回输入法"
+NAME_Customer: "联系客服"
+NAME_score: "评分鼓励我们"
+NAME_feedback: "意见反馈"
+NAME_complaint: "投诉与举报"
+NAME_about: "关于我们"
+NAME_VIPbanner: "setting_banner_vip_zh"
+NAME_settingback: "vc back"
+NAME_edit: "编辑资料"
+NAME_roll: "垂直滚动条, 2页"
+
+#订阅页控件
+NAME_VIPtitle: "成为妙会员\n你一开口，TA就上头"
+NAME_VIPback: "vc back"
+
+#无法切换弹窗
+NAME_SwitchAPPtitle: "安装后无法在其它App切到妙回输入法"
+NAME_SwitchAPPBack: "知道了"
+
+#没有找到键盘
+NAME_noundkeyboardtitle: "没有找到键盘"
+NAME_noundkeyboardBack: "知道了"
+
+#按键效果设置
+NAME_keyboardeffecttitle: "按键效果"
+NAME_volume: "低, 按键音量, 中, 高"
+XPATH_volumecloes: '//XCUIElementTypeTable/XCUIElementTypeCell[1]/XCUIElementTypeButton[1]'
+XPATH_volumemiddle: '//XCUIElementTypeTable/XCUIElementTypeCell[1]/XCUIElementTypeButton[3]'
+XPATH_volumehight: '//XCUIElementTypeTable/XCUIElementTypeCell[1]/XCUIElementTypeButton[5]'
+NAME_shake: "低, 震动强度, 中, 高"
+XPATH_shakecloes: '//XCUIElementTypeTable/XCUIElementTypeCell[2]/XCUIElementTypeButton[1]'
+XPATH_shakemiddle: '//XCUIElementTypeTable/XCUIElementTypeCell[2]/XCUIElementTypeButton[3]'
+XPATH_shakehight: '//XCUIElementTypeTable/XCUIElementTypeCell[2]/XCUIElementTypeButton[5]'
+NAME_keyboardeffectBack: 'vc back'
+
+#设置语言页
+NAME_languageBack: 'vc back'
+NAME_chinese: '简体中文'
+NAME_english: 'English'
+NAME_toastEG: "Language set successfully"
+NAME_toastEN: "语言设置成功"
+NAME_languagetitleEG: "Set language"
+NAME_languagetitle: "设置语言"
+
+#上传表情包
+NAME_emojiadd: "miaohui emoji upload add"
+NAME_emojititle:  "上传表情包"
+NAME_emojiback:  'vc back'
+XPATH_photos1:  '//XCUIElementTypeImage[@name="PXGGridLayout-Info" and @label="截屏, 8月27日, 14:48"]'
+NAME_emjotoast:  '已上传成功，正在审核中'
+XPATH_assertpg:  '//XCUIElementTypeCell/XCUIElementTypeOther/XCUIElementTypeImage'
+NAME_phtotos:  '照片'
+
+#系统分享弹窗
+NAME_sharetitle:  '妙回输入法-高情商回复恋爱AI键盘&追爱脱单神器'
+XPATH_shareclose:  '//XCUIElementTypeCell[@name="actionGroupCell" and @label="拷贝"]/XCUIElementTypeOther[2]/XCUIElementTypeOther[1]/XCUIElementTypeOther'
+
+#联系客服
+NAME_toastcustomer:  "微信 未安装"
+
+#撰写评论
+NAME_scoretitle:  "撰写评论"
+
+
+#意见反馈
+NAME_feedbacktitle:  "意见反馈"
+NAME_feedbackputin:  "提交"
+NAME_feedbacktoast:  "请输入内容"
+XPATH_feedbackinput:  '(//XCUIElementTypeStaticText[@name="请输入内容"])[1]'
+XPATH_feedbackcontact: '(//XCUIElementTypeStaticText[@name="请输入内容"])[2]'
+NAME_addphotos:  'PXGGridLayout-Info'
+NAME_photosaddbutton:  'Add'
+NAME_feedbackback: "vc back"
+NAME_emoicon:  "miaohui_emoji_listen"
+NAME_nub:  "1/4"
+
+#投诉与举报
+NAME_complainttitle:  "投诉与举报"
+NAME_complaint1:  "请输入内容"
+NAME_complaint2:  "请输入内容"
+NAME_complainput:  "提交"
+NAME_iicon:  "*"
+COORD_addphotos:  '{"x":73,"y":540}'
+NAME_complaBack:  "vc back"
+
+#关于我们
+NAME_abouttitle:  "关于我们"
+NAME_user:  "用户协议"
+NAME_privacy:  "隐私协议"
+NAME_userweb:  "妙回输入法用户协议"
+NAME_conback:  "完成"
+NAME_privacyweb:  "妙回输入法隐私政策"
+NAME_aboutback:  "vc back"
+
+#编辑资料页
+NAME_edittitle:  "编辑资料"
+NAME_say:  "性别"
+NAME_age:  "年龄"
+NAME_saytitle:  "选择你的性别"
+NAME_nan:  "男"
+NAME_nv:  "女"
+NAME_yes:  "确定"
+VALUE_setyear2005:  "2005"
+XPATH_year2005:  '//XCUIElementTypePickerWheel[@value="2005"]'
+VALUE_year2010:  "2010"
+VALUE_setmothe10:  "10"
+XPATH_mathe10:  '//XCUIElementTypePickerWheel[@value="10"]'
+VALUE_mothe3:  "3"
+VALUE_day25:  "25"
+XPATH_day25:  '//XCUIElementTypePickerWheel[@value="25"]'
+VALUE_day13:  "13"
+NAME_seredit:  '2010.3.13 双鱼座'
+XPATH_que:  '//XCUIElementTypeButton[@name="确定"]'
+
+#注销弹窗
+NAME_logoutclose:  "alert trial close"
+NAME_logoutttle:  "注销账号后\n您的数据将被清空"

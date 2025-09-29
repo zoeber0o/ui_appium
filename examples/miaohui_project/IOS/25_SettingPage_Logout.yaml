@@ -1,0 +1,29 @@
+desc: IOS_设置页_注销账号
+fixture: IOSHomeSettingPage
+steps:
+  - 点击注销账号选项:
+      关键字: "Click_Element"
+      定位方式: "name"
+      目标对象: "{{NAME_logout}}"
+  - 注销账号校验-获取实际结果:
+      关键字: "assert_expected_result"
+      定位方式: "name"
+      目标对象: "{{NAME_logoutttle}}"
+  - 注销账号校验-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_logoutttle}}"
+      实际结果: "{{ReturnResult}}"
+  - 点击关闭按钮:
+      关键字: "Click_Element"
+      定位方式: "name"
+      目标对象: "{{NAME_logoutclose}}"
+  - 首页校验-获取实际结果:
+      关键字: "assert_expected_result"
+      定位方式: "name"
+      目标对象: "{{NAME_SwitchAPP}}"
+  - 首页弹出-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_SwitchAPP}}"
+      实际结果: "{{ReturnResult}}"

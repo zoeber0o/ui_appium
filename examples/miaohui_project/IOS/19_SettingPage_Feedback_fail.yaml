@@ -1,0 +1,43 @@
+desc: IOS_设置页_意见反馈_为空
+fixture: IOSHomeSettingPage
+steps:
+  - 点击意见反馈选项:
+     关键字: "Click_Element"
+     定位方式: "name"
+     目标对象: "{{NAME_feedback}}"
+  - 意见反馈页校验-获取实际结果:
+     关键字: "assert_expected_result"
+     定位方式: "name"
+     目标对象: "{{NAME_feedbacktitle}}"
+  - 意见反馈页校验-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_feedbacktitle}}"
+      实际结果: "{{ReturnResult}}"
+  - 点击提交按钮:
+      关键字: "Click_Element"
+      定位方式: "name"
+      目标对象: "{{NAME_feedbackputin}}"
+  - toast校验-获取实际结果:
+      关键字: "assert_expected_result"
+      定位方式: "name"
+      目标对象: "{{NAME_feedbacktoast}}"
+  - toast弹出-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_feedbacktoast}}"
+      实际结果: "{{ReturnResult}}"
+  - 点击返回按钮:
+      关键字: "Click_Element"
+      定位方式: "name"
+      目标对象: "{{NAME_feedbackback}}"
+  - 弹窗校验-获取实际结果:
+      关键字: "assert_expected_result"
+      定位方式: "name"
+      目标对象: "{{NAME_SwitchAPP}}"
+  - 弹窗弹出-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_SwitchAPP}}"
+      实际结果: "{{ReturnResult}}"
+

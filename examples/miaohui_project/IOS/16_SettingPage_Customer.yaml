@@ -1,0 +1,16 @@
+desc: IOS_设置页_联系客服
+fixture: IOSHomeSettingPage
+steps:
+  - 点击联系客服选项:
+     关键字: "Click_Element"
+     定位方式: "name"
+     目标对象: "{{NAME_Customer}}"
+  - toast校验-获取实际结果:
+     关键字: "assert_expected_result"
+     定位方式: "name"
+     目标对象: "{{NAME_toastcustomer}}"
+  - toast校验-断言:
+      关键字: "assert_text_comparators"
+      op_stp: "=="
+      预期结果: "{{NAME_toastcustomer}}"
+      实际结果: "{{ReturnResult}}"

@@ -1,0 +1,24 @@
+#首次启动流程
+ID_agree_protocol: com.miaohui.smartkeyboard:id/accept
+ID_notagree_protocol: com.miaohui.smartkeyboard:id/reject
+ID_gender_female: com.miaohui.smartkeyboard:id/female
+ID_gender_male: com.miaohui.smartkeyboard:id/male
+ID_gender_save: com.miaohui.smartkeyboard:id/save
+TEXT_gender: 请选择正确的性别，便于更好的为您服务
+TEXT_age: new UiSelector().text("你的生日在哪一天呢")
+ID_age_save: com.miaohui.smartkeyboard:id/save
+ID_next1: com.miaohui.smartkeyboard:id/iv_next
+ID_next2: com.miaohui.smartkeyboard:id/iv_next
+ID_tv_close: com.miaohui.smartkeyboard:id/tv_close
+ID_sub_close: com.miaohui.smartkeyboard:id/sub_back
+ID_sub_checkbox: com.miaohui.smartkeyboard:id/sub_checkbox"
+ID_sub_buybtn: com.miaohui.smartkeyboard:id/sub_btn
+UIAUT_sku1: new UiSelector().className("android.widget.LinearLayout").instance(2)
+UIAUT_sku2: new UiSelector().className("android.widget.LinearLayout").instance(4)
+ID_Deny_album_permission: android:id/button2
+ID_home_setting: com.miaohui.smartkeyboard:id/iv_setting
+ID_set_about: com.miaohui.smartkeyboard:id/ll_about
+ID_about_user: com.miaohui.smartkeyboard:id/ll_user
+ID_about_back: com.miaohui.smartkeyboard:id/iv_back
+TEXT_title:  欢迎使用【妙回输入法】
+

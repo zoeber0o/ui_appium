@@ -1,0 +1,169 @@
+desc: IOS_首次登陆流程
+fixture: Get_FirstDriver
+steps:
+- 等待元素加载:
+    关键字: "wait_sleep"
+    数据内容: "6"
+- 点击同意协议按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_agree}}"
+- 选择女性角色:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_female}}"
+- 滑动年-2005:
+    关键字: "Sendkeys_Element"
+    定位方式: "ios_predicate"
+    目标对象: "{{VALUE_year1998}}"
+    数据内容: "{{VALUE_year2005}}"
+- 滑动月-10:
+    关键字: "Sendkeys_Element"
+    定位方式: "ios_predicate"
+    目标对象: "{{VALUE_mothe8}}"
+    数据内容: "{{VALUE_mothe10}}"
+- 滑动日-25:
+    关键字: "Sendkeys_Element"
+    定位方式: "ios_predicate"
+    目标对象: "{{VALUE_day8}}"
+    数据内容: "{{VALUE_day10}}"
+- 星座结果断言-实际结果获取:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_constellation}}"
+- 星座结果断言-预期结果对比:
+    关键字: "assert_text_comparators"
+    op_stp: '=='
+    预期结果: "{{NAME_constellation}}"
+    实际结果: "{{ReturnResult}}"
+- 点击保存按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_genderSave}}"
+- 点击下一步按钮进入引导页2:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_next1}}"
+- 左滑进入引导页3:
+    关键字: "SlideCoord_Element"
+    定位方式: "class_name"
+    目标对象: "{{Type_next2}}"
+    方向: 'left'
+- 点击下一步按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_startmiaohui}}"
+- 键盘部署消失判断:
+    关键字: "ShowDisappear_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_title}}"
+- 等待元素加载:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 订阅页断言 - 实际结果获取:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: '{{NAME_subpagetitle}}'
+- 订阅页断言 -预期结果对比:
+    关键字: "assert_text_comparators"
+    op_stp: '=='
+    预期结果: '{{NAME_subpagetitle}}'
+    实际结果: "{{ReturnResult}}"
+- 点击订阅页返回按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_subback}}"
+- 判断添加输入法第一步引导是否弹出:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_setkeyboard_title}}"
+- 结果断言:
+    关键字: "assert_text_comparators"
+    op_stp: '=='
+    预期结果: "{{NAME_setkeyboard_title}}"
+    实际结果: "{{ReturnResult}}"
+- 点击在设置中开启:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_setkeyboard_button}}"
+- 等待页面跳转:
+    关键字: "wait_sleep"
+    数据内容: "3"
+- 点击键盘选项:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{COORD_keyboard}}"
+- 等待页面跳转:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 开启键盘:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{COORD_openkeyboard}}"
+- 等待元素加载:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 允许完全访问:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{COORD_AllowFullAccess}}"
+- 等待元素加载:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 关闭设置app:
+    关键字: "OperationApp"
+    动作: "close"
+    bundleID: "{{setting}}"
+- 打开妙回App:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{miaohui}}"
+- 等待元素加载:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 订阅页断言 - 实际结果获取:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: '{{NAME_subpagetitle}}'
+- 订阅页断言 -预期结果对比:
+    关键字: "assert_text_comparators"
+    op_stp: '=='
+    预期结果: '{{NAME_subpagetitle}}'
+    实际结果: "{{ReturnResult}}"
+- 点击订阅页返回按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_subback}}"
+- 等待元素加载:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 切换妙回输入法页面断言:
+    关键字: "screenshotsree"
+    filepath: "{{Photos_setkeyboard}}"
+    相似比例: '0.6'
+- 点击输入文本框:
+    关键字: "Click_Element"
+    定位方式: "IOS_PREDICATE"
+    目标对象: "{{VALUE_SwitchMethods}}"
+- 等待元素加载:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 长按地球icon:
+    关键字: "LongPress_Element"
+    定位方式: "coord"
+    目标对象: "{{COORD_langicon}}"
+    时间: '1'
+- 点选妙回输入法:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_langset}}"
+- 首页元素校验-实际:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_openweixin}}"
+- 订阅页断言 -预期结果对比:
+    关键字: "assert_text_comparators"
+    op_stp: '=='
+    预期结果: "{{NAME_openweixin}}"
+    实际结果: "{{ReturnResult}}"
+

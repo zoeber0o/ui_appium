@@ -1,0 +1,16 @@
+desc: IOS_首页_打开微信试试
+fixture: IOSHomePage
+steps:
+- 点击打开微信试试按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_Openweixin}}"
+- 获取心动模式title实际数据:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_toast}}"
+- 页面title断言:
+   关键字: "assert_text_comparators"
+   op_stp: "=="
+   预期结果: "{{NAME_toast}}"
+   实际结果: "{{ReturnResult}}"

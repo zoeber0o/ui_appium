@@ -1,0 +1,142 @@
+desc: IOS_首页_截屏回复
+fixture: IOSHomePage
+steps:
+- 点击截屏回复按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_Screenshotreply}}"
+- 获取半弹窗实际数据:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_alertScreentitle}}"
+- 半弹窗弹出断言:
+   关键字: "assert_text_comparators"
+   op_stp: "=="
+   预期结果: "{{NAME_alertScreentitle}}"
+   实际结果: "{{ReturnResult}}"
+- 点击添加截屏回复指令按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_nextbutton}}"
+- 等待页面跳转:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 返回主端app:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{miaohui}}"
+- 等待页面跳转:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 获取第二页title-实际结果:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_0_title}}"
+- 校验title是否正确-断言:
+    关键字: "assert_text_comparators"
+    op_stp: "=="
+    预期结果: "{{NAME_potos_0_title}}"
+    实际结果: "{{ReturnResult}}"
+- 左滑到第二个页面:
+    关键字: "SlideCoord_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_1}}"
+    方向: "left"
+- 获取第三页-实际结果:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_title}}"
+- 第三页结果校验-断言:
+   关键字: "assert_text_comparators"
+   op_stp: "=="
+   预期结果: "{{NAME_potos_title}}"
+   实际结果: "{{ReturnResult}}"
+- 左滑到第四个页面:
+    关键字: "SlideCoord_Element"
+    定位方式: "xpath"
+    目标对象: "{{XPATH_potos_2}}"
+    方向: "left"
+- 获取第四个页面-实际结果:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_2_title}}"
+- 检验元素信息是否正确-断言:
+    关键字: "assert_text_comparators"
+    op_stp: "=="
+    预期结果: "{{NAME_potos_2_title}}"
+    实际结果: "{{ReturnResult}}"
+- 左滑到第五个页面:
+    关键字: "SlideCoord_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_3}}"
+    方向: "left"
+- 获取第五个页面-实际结果:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_4_title}}"
+- 检验元素信息是否正确-断言:
+    关键字: "assert_text_comparators"
+    op_stp: "=="
+    预期结果: "{{NAME_potos_4_title}}"
+    实际结果: "{{ReturnResult}}"
+- 左滑到第六个页面:
+    关键字: "SlideCoord_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_4}}"
+    方向: "left"
+- 获取第六个页面-实际结果:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_5_title}}"
+- 检验元素信息是否正确-断言:
+    关键字: "assert_text_comparators"
+    op_stp: "=="
+    预期结果: "{{NAME_potos_5_title}}"
+    实际结果: "{{ReturnResult}}"
+- 左滑到第七个页面:
+    关键字: "SlideCoord_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_5}}"
+    方向: "left"
+- 获取第七个页面-实际结果:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_potos_6_title}}"
+- 检验元素信息是否正确-断言:
+    关键字: "assert_text_comparators"
+    op_stp: "=="
+    预期结果: "{{NAME_potos_6_title}}"
+    实际结果: "{{ReturnResult}}"
+- 点击设置按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_opensetting}}"
+- 返回主端app:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{miaohui}}"
+- 等待页面跳转:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 获取完成页-实际结果:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_title_end}}"
+- 检验元素信息是否正确-断言:
+    关键字: "assert_text_comparators"
+    op_stp: "=="
+    预期结果: "{{NAME_title_end}}"
+    实际结果: "{{ReturnResult}}"
+- 返回app 首页:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{tap_home}}"
+- 获取首页-实际数据:
+    关键字: "assert_expected_result"
+    定位方式: "name"
+    目标对象: "{{NAME_poefile}}"
+- 首页-断言:
+   关键字: "assert_text_comparators"
+   op_stp: "=="
+   预期结果: "{{NAME_poefile}}"
+   实际结果: "{{ReturnResult}}"
