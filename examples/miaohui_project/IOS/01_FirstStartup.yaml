@@ -103,13 +103,6 @@ steps:
 - 等待元素加载:
     关键字: "wait_sleep"
     数据内容: "2"
-- 允许完全访问:
-    关键字: "Click_Element"
-    定位方式: "coord"
-    目标对象: "{{COORD_AllowFullAccess}}"
-- 等待元素加载:
-    关键字: "wait_sleep"
-    数据内容: "2"
 - 关闭设置app:
     关键字: "OperationApp"
     动作: "close"

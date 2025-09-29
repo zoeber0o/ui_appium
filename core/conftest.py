@@ -10,6 +10,8 @@ from allure_commons._allure import attach
 from allure_commons.types import AttachmentType as attachment_type
 from parse.yamlcaseParse import Read_context_from_yaml
 from appium.webdriver.common.appiumby import AppiumBy
+from time import sleep
+from extend.Key_word import *
 
 #创建设备连接driver，存储到全局变量
 @pytest.fixture(scope="session")
@@ -122,6 +124,55 @@ def IOSHomeSettingPage():
 def IOSKeyBoardPage():
     driver = getattr(Context, "driver")
     wait = WebDriverWait(driver, 10, 0.5)
+    try:
+        wait.until(lambda x: x.find_element(AppiumBy.NAME,"列表"))
+    except Exception:
+        driver.activate_app("com.apple.reminders")
+    sleep(1)
+    #唤起键盘
+    driver.execute_script("mobile: tap",{"x":195,"y":307})
+    sleep(1)
+    try:
+        if KeyWord().screenshotsree('./parse/IOS_photos/keyboradFullAccessAllowedtitle.png',0.8): #判断是不是在允许完全访问状态
+            sleep(0.5)
+            driver.execute_script("mobile: tap", {"x": 305, "y": 488}) #点击去开启
+            sleep(0.5)
+            KeyWord().screenshotsree("./parse/IOS_photos/keyboradFullAccessAllowedpop.png", 0.8)  # 权限引导弹窗断言
+            sleep(0.5)
+            driver.execute_script("mobile: tap", {"x": 184, "y": 683}) #点击去设置
+            sleep(1)
+            try:
+                WebDriverWait(driver, 10, 1).until(lambda x: x.find_element(AppiumBy.NAME, "KEYBOARDS")).click() #判断是否跳转到正确的设置页
+            except TimeoutException:
+                driver.terminate_app("com.apple.Preferences") #杀掉设置页
+                driver.activate_app("com.apple.reminders") #唤起记事本
+                driver.execute_script("mobile: tap", {"x": 195, "y": 307}) #唤起键盘
+                sleep(0.5)
+                driver.execute_script("mobile: tap", {"x": 305, "y": 488}) #点击允许完全访问按钮
+                driver.execute_script("mobile: tap", {"x": 184, "y": 683}) #点击跳转到设置页
+                WebDriverWait(driver, 10, 1).until(lambda x: x.find_element(AppiumBy.NAME, "KEYBOARDS")).click() #点击键盘选项
+            WebDriverWait(driver, 10, 1).until(
+                lambda x: x.find_element(AppiumBy.XPATH, '//XCUIElementTypeSwitch[@name="允许完全访问"]')).click() #点击允许完全访问button
+            WebDriverWait(driver, 10, 1).until(lambda x: x.find_element(AppiumBy.NAME, "妙回输入法")).click() #点击返回按钮
+            driver.activate_app("com.apple.reminders")
+            sleep(1)
+            # 唤起键盘
+            driver.execute_script("mobile: tap", {"x": 195, "y": 307})
+        elif KeyWord().screenshotsree('./parse/IOS_photos/keyboradvippop.png',0.8):
+
+            pass
+        elif KeyWord().screenshotsree('./parse/IOS_photos/keyboradjintai.png',0.8):
+            driver.execute_script("mobile: tap", {"x": 288, "y": 509})
+            pass
+        else:
+            ed = wait.until(lambda x: x.find_element(AppiumBy.NAME,"下一个键盘"))
+            driver.execute_script("mobile: longPress",{"elementId": ed.id,"duration": 1})
+            #Chatterly — 妙回输入法, 中文
+            wait.until(lambda  x: x.find_element(AppiumBy.NAME,'Chatterly — 妙回输入法, 中文')).click()
+    except Exception:
+        raise Exception
+
+    yield driver
 
 
 
