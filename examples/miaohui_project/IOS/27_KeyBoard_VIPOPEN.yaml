@@ -1,0 +1,82 @@
+desc: IOS_键盘VIP开通测试
+fixture: IOSKeyBoardPage
+steps:
+- 点击润色按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_Polishing}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 点击日常tab:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_richang}}"
+- 点击高情商选项:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_gaoqingshang}}"
+- VIP弹窗图像识别:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardVIPpop}}"
+    相似比例: "0.6"
+- 点击VIP关闭按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_keyboardVIPpopback}}"
+- 键盘静态页面校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_Keyboardjingtai}}"
+    相似比例: "0.6"
+- 收起键盘:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_CollapseExpand}}"
+- 唤起键盘:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_CollapseExpand}}"
+- VIP弹窗图像识别:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardVIPpop}}"
+    相似比例: "0.6"
+- 点击立即解锁无限使用按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_OPENVIP}}"
+- 等待6s:
+    关键字: "wait_sleep"
+    数据内容: "6"
+- 系统支付弹窗图像识别:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardSYSVIPopen}}"
+    相似比例: "0.6"
+- 关闭系统支付弹窗:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_sysVIPback}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 点击恢复购买按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{COORD_subregain}}"
+- 等待10s:
+    关键字: "wait_sleep"
+    数据内容: "10"
+- 返回备忘录:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{BUNDLE_Reminders_ID}}"
+- 唤起键盘:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_CollapseExpand}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- VIP弹窗图像识别:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_Keyboardjingtai}}"
+    相似比例: "0.6"

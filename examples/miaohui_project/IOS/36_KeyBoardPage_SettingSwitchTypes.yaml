@@ -1,0 +1,41 @@
+desc: IOS_键盘类型切换
+fixture: IOSKeyBoardPage
+steps:
+- 点击键盘菜单按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_setlist}}"
+- 键盘设置页校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardSettingPage}}"
+    相似比例: "0.6"
+- 点击切换九键按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{COORD_keyboardqh}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 九键页面断言:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardSettingNineKey}}"
+    相似比例: "0.8"
+- 点击键盘菜单按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_setlist}}"
+- 键盘设置页校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardSettingPage}}"
+    相似比例: "0.6"
+- 点击切换九键按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{COORD_keyboardqh}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 静态键盘校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_Keyboardjingtai}}"
+    相似比例: "0.6"

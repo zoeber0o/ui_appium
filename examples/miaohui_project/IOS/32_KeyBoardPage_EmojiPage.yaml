@@ -1,0 +1,43 @@
+desc: IOS_表情包页面校验
+fixture: IOSKeyBoardPage
+steps:
+- 点击emoji按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_emoji}}"
+- 表情包tab切换:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_emojitab}}"
+- 等待3s:
+    关键字: "wait_sleep"
+    数据内容: "3"
+- 点击第一个表情包:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_emojilist1}}"
+- 等待0.5s:
+    关键字: "wait_sleep"
+    数据内容: "0.5"
+- 表情包复制页面:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardEmojiCopy}}"
+    相似比例: "0.8"
+- 点击取消按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_cancal}}"
+- 点击表情包返回按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_emojiback}}"
+- 等待2s:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 静态键盘校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_Keyboardjingtai}}"
+    相似比例: "0.6"
+
+
+

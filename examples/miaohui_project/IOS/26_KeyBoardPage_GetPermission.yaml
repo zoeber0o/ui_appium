@@ -1,0 +1,102 @@
+desc: IOS_允许完全访问权限
+fixture: IOSKeyBoardPage
+steps:
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 检验键盘页面是否正确:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_FullAccessAllowedtitle}}"
+    相似比例: "0.6"
+- 点击允许完全访问按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_Allowfullaccess}}"
+- 等待0.5s:
+    关键字: "wait_sleep"
+    数据内容: "0.5"
+- 引导权限弹窗页面校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_FullAcessAllowedpop}}"
+    相似比例: "0.8"
+- 等待0.5s:
+    关键字: "wait_sleep"
+    数据内容: "0.5"
+- 点击去设置按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_Opensetting}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "2"
+- 设置页判断逻辑:
+    关键字: "TryFun_asser"
+    try_value:
+        - 关键字: "Click_Element"
+          定位方式: "name"
+          目标对象: "{{NAME_keyboardset}}"
+    except_value:
+        - 关键字: "OperationApp"
+          动作: "close"
+          bundleID: "{{BUNDLE_SettingPage}}"
+        - 关键字: "OperationApp"
+          动作: "open"
+          bundleID: "{{BUNDLE_Reminders_ID}}"
+        - 关键字: "Click_Element"
+          定位方式: "coord"
+          目标对象: "{{CORRD_CollapseExpand}}"
+        - 关键字: "wait_sleep"
+          数据内容: "1"
+        - 关键字: "Click_Element"
+          定位方式: "coord"
+          目标对象: "{{CORRD_Allowfullaccess}}"
+        - 关键字: "Click_Element"
+          定位方式: "coord"
+          目标对象: "{{CORRD_Opensetting}}"
+        - 关键字: "Click_Element"
+          定位方式: "name"
+          目标对象: "{{NAME_keyboardset}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 点击允许完全访问开启按钮:
+    关键字: "Click_Element"
+    定位方式: "xpath"
+    目标对象: "{{XPATH_Allowfullaccessbutton}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 点击返回按钮:
+    关键字: "Click_Element"
+    定位方式: "name"
+    目标对象: "{{NAME_keyboardback}}"
+- 唤起主端:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{BUNDLE_miaohui_ID}}"
+- 唤起备忘录:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{BUNDLE_Reminders_ID}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 唤起键盘:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_CollapseExpand}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 权限开通后静态键盘校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_Keyboardjingtai}}"
+    相似比例: "0.6"
+- 收起键盘:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_CollapseExpand}}"
+
+
+
+

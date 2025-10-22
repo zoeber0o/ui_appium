@@ -1,0 +1,116 @@
+desc: IOS_润色校验
+fixture: IOSKeyBoardPage
+steps:
+- 点击按键J:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_J}}"
+- 点击按键i:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_i}}"
+- 点击按键n:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_n}}"
+- 点击按键T:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_t}}"
+- 点击按键i:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_i}}"
+- 点击按键a:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_a}}"
+- 点击按键n:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_n}}"
+- 点击按键T:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_t}}"
+- 点击按键i:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_i}}"
+- 点击按键a:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_a}}"
+- 点击按键n:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_n}}"
+- 点击按键q:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_q}}"
+- 点击按键i:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_i}}"
+- 点击按键b:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_b}}"
+- 点击按键u:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_u}}"
+- 点击按键c:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_c}}"
+- 点击按键u:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_u}}"
+- 点击按键o:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_o}}"
+- 点击候选词:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_houxuan}}"
+- 点击润色按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_Polishing}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 点击日常tab:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_richang}}"
+- 点击高情商选项:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_gaoqingshang}}"
+- 等待6s:
+    关键字: "wait_sleep"
+    数据内容: "6"
+- 润色结果页面校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardPolishingtitle}}"
+    相似比例: "0.8"
+- 点击首个选项:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_Polishingselect1}}"
+- 等待1s:
+    关键字: "wait_sleep"
+    数据内容: "1"
+- 润色结果页面校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_Keyboardjingtai}}"
+    相似比例: "0.6"
+- 收起键盘:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_CollapseExpand}}"

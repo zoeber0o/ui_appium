@@ -1,0 +1,63 @@
+#点击事件
+''
+  定位方法： name\xpath\type\ios_predicate\coord
+''
+#点击事件
+- 步骤名称:
+    关键字: "Click_Element"
+    定位方式: ""
+    目标对象: ""
+
+#获取实际数据事件
+- 步骤名称:
+    关键字: "assert_expected_result"
+    定位方式: ""
+    目标对象: ""
+
+#断言事件
+- 步骤名称:
+   关键字: "assert_text_comparators"
+   op_stp: ""
+   预期结果: ""
+   实际结果: "{{ReturnResult}}"
+
+#调起、关闭app
+- 步骤名称:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{miaohui}}"
+
+#图像识别断言
+- 步骤名称:
+    关键字: "screenshotsree"
+    filepath: ""
+    相似比例: ""
+
+#强制等待
+- 步骤名称:
+    关键字: "wait_sleep"
+    数据内容: ""
+#滑动事件
+- 步骤名称:
+    关键字: 'SlideCoord_Element'
+    定位方式:
+    目标对象:
+    方向:  #up or down
+
+#判断逻辑 - 判断逻辑中不要加入断言事件
+- 步骤名称:
+    关键字: "TryFun_asser"
+    try_value:
+      -   关键字: "Click_Element"
+          定位方式: "name"
+          目标对象: "{{KEYBOARDS}}"
+      - 关键字: "Click_Element"
+        定位方式: "name"
+        目标对象: "{{KEYBOARDS}}"
+    except_value:
+      -   关键字: "OperationApp"
+          动作: "close"
+          bundleID: "{{miaohui}}"
+      -   关键字: "OperationApp"
+          动作: "open"
+          bundleID: "{{miaohui}}"

@@ -1,0 +1,44 @@
+desc: IOS_键盘语言设置页跳转
+fixture: IOSKeyBoardPage
+steps:
+- 点击键盘菜单按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{CORRD_setlist}}"
+- 键盘设置页校验:
+    关键字: "screenshotsree"
+    filepath: "{{Filepath_KeyboardSettingPage}}"
+    相似比例: "0.6"
+- 点击语言设置按钮:
+    关键字: "Click_Element"
+    定位方式: "coord"
+    目标对象: "{{COORD_settinglag}}"
+- 判断是否弹出订阅页弹窗:
+    关键字: "TryFun_asser"
+    try_value:
+      - 关键字: "Show_Element"
+        定位方式: "name"
+        目标对象: "{{NAME_VIPtitle1}}"
+      - 关键字: "Click_Element"
+        定位方式: "name"
+        目标对象: "{{NAME_VIPback}}"
+      - 关键字: "Show_Element"
+        定位方式: "name"
+        目标对象: "{{NAME_language}}"
+    except_value:
+      -   关键字: "Show_Element"
+          定位方式: "name"
+          目标对象: "{{NAME_language}}"
+- 获取断言结果:
+    关键字: "assert_expected_result_name"
+    定位方式: "name"
+    目标对象: "{{NAME_language}}"
+- 预期结果断言:
+   关键字: "assert_text_comparators"
+   op_stp: "=="
+   预期结果: "{{NAME_language}}"
+   实际结果: "{{ReturnResult}}"
+- 返回备忘录:
+    关键字: "OperationApp"
+    动作: "open"
+    bundleID: "{{BUNDLE_Reminders_ID}}"
