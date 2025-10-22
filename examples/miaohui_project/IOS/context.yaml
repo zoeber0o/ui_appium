@@ -37,6 +37,7 @@ NAME_sub_continue1: "继续"
 NAME_subcheck: "icon noselected"
 NAME_subback: "vc back"
 NAME_subregain: "icon huifu zh"
+COORD_subregain: '{"x":311,"y":71}'
 NAME_subsku: "vip_content_cell_background"
 NAME_subpagetitle: "成为妙会员\n你一开口，TA就上头"
 
@@ -79,6 +80,7 @@ NAME_Recruitment: "体验官招募"
 NAME_Openweixin: "打开微信试试"
 NAME_discounts: "立享优惠"
 NAME_toast: "微信 未安装"
+NAME_VIPageintoasst: "恢复购买成功"
 
 #订阅半弹窗
 NAME_semisub_continue: "继续"
@@ -259,6 +261,8 @@ NAME_logoutttle:  "注销账号后\n您的数据将被清空"
 BUNDLE_massage_ID: "com.apple.MobileSMS"
 BUNDLE_Notes_ID: "com.apple.mobilenotes"
 BUNDLE_Reminders_ID: "com.apple.reminders"
+BUNDLE_SettingPage: "com.apple.Preferences"
+BUNDLE_miaohui_ID: "com.miaohui.smartkeyboard"
 
 #唤起、收起点击位置
 CORRD_CollapseExpand: '{"x":195,"y":307}'
@@ -266,16 +270,44 @@ NAME_listback: "列表"
 
 #开放权限流程
 CORRD_Allowfullaccess: '{"x":305,"y":488}' #允许完全访问 按钮
+CORRD_OPENVIP: '{"x":194,"y":666}' #键盘VIP半弹窗- 立即解锁无限使用弹窗
+CORRD_keyboardVIPpopback: '{"x":340,"y":553}' #键盘VIP半弹窗- 关闭按钮
+CORRD_sysVIPback: '{"x":345,"y":420}' #系统支付弹窗 关闭按钮
 CORRD_Opensetting: '{"x":184,"y":683}' #去设置 按钮
 NAME_keyboardset: "KEYBOARDS" #设置页 键盘选项
 Labe_keyboardassert: "键盘" # 键盘定位断言
 XPATH_Allowfullaccessbutton: '//XCUIElementTypeSwitch[@name="允许完全访问"]' #开启选项 定位
 Labe_Allowfullaccess: '允许完全访问'
 NAME_keyboardback: "妙回输入法" #返回back 按钮
-NAME_VIPtitle1: "成为妙会员\n成为妙会员 畅聊妙无边"
+NAME_VIPtitle1: "成为妙会员\n你一开口，TA就上头"
 NAME_pestbutton: '从其他App粘贴'
 NAME_pestopentt: '允许'
-
+XPATH_pestexpect: '//XCUIElementTypeButton[@name="从其他App粘贴"]'
+NAME_pestaxx: '从其他App粘贴、允许'
+#允许完全访问title
+Filepath_FullAccessAllowedtitle: './parse/IOS_photos/keyboradFullAccessAllowedtitle.png'
+#允许完全访问弹窗
+Filepath_FullAcessAllowedpop: './parse/IOS_photos/keyboradFullAccessAllowedpop.png'
+#静态键盘path
+Filepath_Keyboardjingtai: './parse/IOS_photos/keyboradjintai.png'
+#VIP半弹窗
+Filepath_KeyboardVIPpop: './parse/IOS_photos/keyboradvippop.png'
+#润色页面title
+Filepath_KeyboardPolishingtitle: './parse/IOS_photos/keyboard_Polishingtitle.png'
+#粘贴引导横幅
+Filepath_KeyboardPastetitle: './parse/IOS_photos/keyboard_pastetitle.png'
+#粘贴引导弹窗
+Filepath_KeyboardPastepoop: './parse/IOS_photos/keyboard_pastepop.png'
+#帮回title
+Filepath_KeyboardReplytilte: './parse/IOS_photos/keyboard_replytitle.png'
+#emoji复制页面
+Filepath_KeyboardEmojiCopy: './parse/IOS_photos/KeyBoard_EmojiCopyPage.png'
+#键盘设置页静态
+Filepath_KeyboardSettingPage: './parse/IOS_photos/KeyBoard_SettingPage.png'
+#九键页面静态
+Filepath_KeyboardSettingNineKey: './parse/IOS_photos/KeyBoard_SettingNineKeys.png'
+#键盘唤起的支付系统弹窗
+Filepath_KeyboardSYSVIPopen: './parse/IOS_photos/KeyBoard_sysVIPopen.png'
 
 #输入流程
 CORRD_J:  '{"x":263,"y":599}'
@@ -313,13 +345,13 @@ CORRD_screenshot: '{"x":110,"y":488}' #截屏按钮
 CORRD_emoji: '{"x":83,"y":490}' #表情包按钮
 CORRD_setlist: '{"x":28,"y":489}' #更多设置按钮
 CORRD_backboard: '{"x":247,"y":484}'  #返回键盘按钮
-CORRD_paseropen: '{"x":298,"y":528}' #去设置 粘贴按钮
+CORRD_paseropen: '{"x":298,"y":573}' #去开启 粘贴按钮
 CORRD_keyboardback: '{"x":348,"y":483}' #润色页面键盘按钮
 
 
 #场景页
-CORRD_richang: '{"x":196,"y":5287}'
-CORRD_gaoqingshang: '{"x":200,"y":624}'
+CORRD_richang: '{"x":196,"y":528}'
+CORRD_gaoqingshang: '{"x":200,"y":577}'
 CORRD_Polishingselect1: '{"x":157,"y":541}'
 
 #表情包页动作
@@ -340,13 +372,3 @@ COORD_keyboardset_prefile: '{"x":72,"y":569}' #设置页心动button
 COORD_keyboardqh: '{"x":295,"y":574}' #切换九键button
 COORD_setmodelselect: '{"x":183,"y":573}' #切换大模型
 COORD_settinglag: '{"x":183,"y":674}' #切换语言button
-
-#提醒允许完全访问照片
-Path_allowsettingphotos: '/Users/huangjiacong/Desktop/Project_appuim/ios_miaohui_porject/ios_template/setting_keyborad_1.png'
-#引导 弹窗一
-Path_allowpopup1: '/Users/huangjiacong/Desktop/Project_appuim/ios_miaohui_porject/ios_template/allowpopup1.png'
-#权限设置引导横幅
-path_pastpopup: '/Users/huangjiacong/Desktop/Project_appuim/ios_miaohui_porject/ios_template/pastpopup.png'
-#权限引导弹窗
-path_popuppestii: '/Users/huangjiacong/Desktop/Project_appuim/ios_miaohui_porject/ios_template/popuppestii.png'
-

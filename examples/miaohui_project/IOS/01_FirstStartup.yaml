@@ -1,6 +1,8 @@
 desc: IOS_首次登陆流程
 fixture: Get_FirstDriver
 steps:
+- 清空VIP状态:
+    关键字: 'del_VIP'
 - 等待元素加载:
     关键字: "wait_sleep"
     数据内容: "6"
@@ -114,22 +116,6 @@ steps:
 - 等待元素加载:
     关键字: "wait_sleep"
     数据内容: "2"
-- 订阅页断言 - 实际结果获取:
-    关键字: "assert_expected_result"
-    定位方式: "name"
-    目标对象: '{{NAME_subpagetitle}}'
-- 订阅页断言 -预期结果对比:
-    关键字: "assert_text_comparators"
-    op_stp: '=='
-    预期结果: '{{NAME_subpagetitle}}'
-    实际结果: "{{ReturnResult}}"
-- 点击订阅页返回按钮:
-    关键字: "Click_Element"
-    定位方式: "name"
-    目标对象: "{{NAME_subback}}"
-- 等待元素加载:
-    关键字: "wait_sleep"
-    数据内容: "2"
 - 切换妙回输入法页面断言:
     关键字: "screenshotsree"
     filepath: "{{Photos_setkeyboard}}"
@@ -150,11 +136,14 @@ steps:
     关键字: "Click_Element"
     定位方式: "name"
     目标对象: "{{NAME_langset}}"
+- 等待元素加载:
+    关键字: "wait_sleep"
+    数据内容: "2"
 - 首页元素校验-实际:
     关键字: "assert_expected_result"
     定位方式: "name"
     目标对象: "{{NAME_openweixin}}"
-- 订阅页断言 -预期结果对比:
+- 首页断言 -预期结果对比:
     关键字: "assert_text_comparators"
     op_stp: '=='
     预期结果: "{{NAME_openweixin}}"

@@ -1,10 +1,145 @@
-value = {'case_info': [{'desc': 'IOS_首次登陆流程', 'fixture': 'Get_FirstDriver', 'steps': [{'等待元素加载': {'关键字': 'wait_sleep', '数据内容': '6'}}, {'点击同意协议按钮': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_agree}}'}}, {'选择女性角色': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_female}}'}}, {'滑动年-2005': {'关键字': 'Sendkeys_Element', '定位方式': 'ios_predicate', '目标对象': '{{VALUE_year1998}}', '数据内容': '{{VALUE_year2005}}'}}, {'滑动月-10': {'关键字': 'Sendkeys_Element', '定位方式': 'ios_predicate', '目标对象': '{{VALUE_mothe8}}', '数据内容': '{{VALUE_mothe10}}'}}, {'滑动日-25': {'关键字': 'Sendkeys_Element', '定位方式': 'ios_predicate', '目标对象': '{{VALUE_day8}}', '数据内容': '{{VALUE_day10}}'}}, {'星座结果断言-实际结果获取': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_constellation}}'}}, {'星座结果断言-预期结果对比': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_constellation}}', '实际结果': '{{ReturnResult}}'}}, {'点击保存按钮': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_genderSave}}'}}, {'点击下一步按钮进入引导页2': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_next1}}'}}, {'左滑进入引导页3': {'关键字': 'SlideCoord_Element', '定位方式': 'class_name', '目标对象': '{{Type_next2}}', '方向': 'left'}}, {'点击下一步按钮': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_startmiaohui}}'}}, {'键盘部署消失判断': {'关键字': 'ShowDisappear_Element', '定位方式': 'name', '目标对象': '{{NAME_title}}'}}, {'等待元素加载': {'关键字': 'wait_sleep', '数据内容': '1'}}, {'订阅页断言 - 实际结果获取': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_subpagetitle}}'}}, {'订阅页断言 -预期结果对比': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_subpagetitle}}', '实际结果': '{{ReturnResult}}'}}, {'点击订阅页返回按钮': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_subback}}'}}, {'判断添加输入法第一步引导是否弹出': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_setkeyboard_title}}'}}, {'结果断言': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_setkeyboard_title}}', '实际结果': '{{ReturnResult}}'}}, {'点击在设置中开启': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_setkeyboard_button}}'}}, {'等待页面跳转': {'关键字': 'wait_sleep', '数据内容': '3'}}, {'点击键盘选项': {'关键字': 'Click_Element', '定位方式': 'coord', '目标对象': '{{COORD_keyboard}}'}}, {'等待页面跳转': {'关键字': 'wait_sleep', '数据内容': '2'}}, {'开启键盘': {'关键字': 'Click_Element', '定位方式': 'coord', '目标对象': '{{COORD_openkeyboard}}'}}, {'等待元素加载': {'关键字': 'wait_sleep', '数据内容': '2'}}, {'允许完全访问': {'关键字': 'Click_Element', '定位方式': 'coord', '目标对象': '{{COORD_AllowFullAccess}}'}}, {'等待元素加载': {'关键字': 'wait_sleep', '数据内容': '2'}}, {'关闭设置app': {'关键字': 'OperationApp', '动作': 'close', 'bundleID': '{{setting}}'}}, {'打开妙回App': {'关键字': 'OperationApp', '动作': 'open', 'bundleID': '{{miaohui}}'}}, {'等待元素加载': {'关键字': 'wait_sleep', '数据内容': '2'}}, {'订阅页断言 - 实际结果获取': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_subpagetitle}}'}}, {'订阅页断言 -预期结果对比': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_subpagetitle}}', '实际结果': '{{ReturnResult}}'}}, {'点击订阅页返回按钮': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_subback}}'}}, {'等待元素加载': {'关键字': 'wait_sleep', '数据内容': '2'}}, {'切换妙回输入法页面断言': {'关键字': 'screenshotsree', 'filepath': '{{Photos_setkeyboard}}', '相似比例': '0.6'}}, {'点击输入文本框': {'关键字': 'Click_Element', '定位方式': 'IOS_PREDICATE', '目标对象': '{{VALUE_SwitchMethods}}'}}, {'等待元素加载': {'关键字': 'wait_sleep', '数据内容': '1'}}, {'长按地球icon': {'关键字': 'LongPress_Element', '定位方式': 'coord', '目标对象': '{{COORD_langicon}}', '时间': '1'}}, {'点选妙回输入法': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_langset}}'}}, {'首页元素校验-实际': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_openweixin}}'}}, {'订阅页断言 -预期结果对比': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_openweixin}}', '实际结果': '{{ReturnResult}}'}}], '_case_name': 'IOS_首次登陆流程'}, {'desc': 'IOS_首页_选择大模型', 'fixture': 'IOSHomePage', 'steps': [{'点击选择大模型按钮': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_selectmodel}}'}}, {'获取半弹窗实际数据': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_selectmodel}}'}}, {'半弹窗弹出断言': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_selectmodel}}', '实际结果': '{{返回结果}}'}}, {'点击豆包大模型': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_doubao}}'}}, {'获取切换后模型数据-实际结果': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_doubao}}'}}, {'校验是否切换到豆包-断言': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_doubao}}', '实际结果': '{{返回结果}}'}}, {'点击选择大模型按钮': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_selectmodel}}'}}, {'获取半弹窗实际数据': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_selectmodel}}'}}, {'半弹窗弹出断言': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_selectmodel}}', '实际结果': '{{返回结果}}'}}, {'点击通义千问大模型': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_qianwen}}'}}, {'获取切换后模型数据': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_qianwen}}'}}, {'校验是否切换到通义千问': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_qianwen}}', '实际结果': '{{返回结果}}'}}, {'点击选择大模型按钮': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_selectmodel}}'}}, {'获取半弹窗实际数据': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_selectmodel}}'}}, {'半弹窗弹出断言': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_selectmodel}}', '实际结果': '{{返回结果}}'}}, {'点击DeepSeek大模型': {'关键字': 'Click_Element', '定位方式': 'name', '目标对象': '{{NAME_DeepSeek}}'}}, {'获取切换后模型数据': {'关键字': 'assert_expected_result', '定位方式': 'name', '目标对象': '{{NAME_DeepSeek}}'}}, {'校验是否切换到DeepSeek': {'关键字': 'assert_text_comparators', 'op_stp': '==', '预期结果': '{{NAME_DeepSeek}}', '实际结果': '{{返回结果}}'}}], '_case_name': 'IOS_首页_选择大模型'}], 'case_name': ['IOS_首次登陆流程', 'IOS_首页_选择大模型']}
-fx_lists = []
-for p in value['case_info']:
-    for k, v in p.items():
-        if k == 'fixture':
-            fx_lists.append([v])
-        else:
-            pass
+import os
+from time import sleep
+import time
+from appium.options.android import UiAutomator2Options
+from parse.Devices_info import *
+from appium import webdriver
+from selenium.webdriver.support.wait import WebDriverWait
+from appium.webdriver.common.appiumby import AppiumBy
+import cv2
+import numpy as np
 
-print(fx_lists)
+options = UiAutomator2Options()
+options.set_capability("platformName", android_formName)
+options.set_capability("platformVersion", android_version)
+options.set_capability("deviceName", android_devicesName)
+options.set_capability("automationName", "UiAutomator2")
+options.set_capability("appActivity", android_activity)
+options.set_capability("appPackage", android_package)
+options.set_capability("noReset", True)
+options.set_capability("waitForIdleTimeout", 0)
+options.set_capability("waitForNavigationTimeout", 0)
+options.set_capability("ignoreUnimportantViews", True)
+options.set_capability("disableAndroidWatchers", True)
+url = "http://127.0.0.1:4723"
+
+def sereent(filepath,driver):
+    Expectimg = cv2.imread(filepath)
+    Readlity = driver.get_screenshot_as_png()
+
+    image_array = np.fromstring(Readlity, dtype=np.uint8)
+    screenshot = cv2.imdecode(image_array, cv2.IMREAD_COLOR)
+
+    templaye = Expectimg
+    templaye_gray = cv2.cvtColor(templaye, cv2.COLOR_BGR2GRAY)
+    screenshot_gray = cv2.cvtColor(screenshot, cv2.COLOR_BGR2GRAY)
+
+    res = cv2.matchTemplate(screenshot_gray, templaye_gray, cv2.TM_CCOEFF_NORMED)
+    min_val, max_val, min_loc, max_loc = cv2.minMaxLoc(res)
+
+    threshold = 0.8
+    if max_val > threshold:
+        cv2.imwrite(f"succes_test.png", screenshot)
+        del screenshot, screenshot_gray, templaye, templaye_gray, res
+        return True
+    else:
+        cv2.imwrite(f"fail_test.png", screenshot)
+        return False
+
+def PermissionVerification():
+    android_package = 'com.ss.android.ugc.aweme'
+    android_activity = 'com.ss.android.ugc.aweme.main.MainActivity'
+    # android_devicesName = 'HarmonyDevice'
+    options.set_capability("appPackage", android_package)
+    options.set_capability("appActivity", android_activity)
+    options.set_capability("ignoreHiddenApiPolicyError",True)
+    options.set_capability("unlockType", 'pattern')
+    options.set_capability("unlockKey", pattern)
+
+    # options.set_capability("deviceName", android_devicesName)
+    # options.set_capability("udid", "29Q0223902023525")
+    # android_devicesName = "29Q0223902023525"
+    driver = webdriver.Remote(url, options=options)
+    wait = WebDriverWait(driver, 10, 0.5)
+    os.system(
+        f'adb -s {android_devicesName} shell am start '
+        '-a android.intent.action.VIEW '
+        '-d "snssdk1128://chat/?uid=7458647385288590396" '
+        'com.ss.android.ugc.aweme'
+    )
+
+
+
+    sleep(5)
+    wait.until(lambda x: x.find_element(AppiumBy.ANDROID_UIAUTOMATOR,'new UiSelector().text("zoe").instance(1)')).click()
+    wait.until(lambda x: x.find_element(AppiumBy.ID,'com.ss.android.ugc.aweme:id/msg_et')).click()
+    wait.until(lambda x: x.find_element(AppiumBy.ID,'com.ss.android.ugc.aweme:id/msg_et')).click()
+    sleep(1)
+    os.system(f'adb -s {android_devicesName} shell input tap 275 1045')
+    sleep(1)
+    try:
+        wait.until(lambda x: x.find_element(AppiumBy.ID,'com.miaohui.smartkeyboard:id/textView33'))
+        Readlity = driver.get_screenshot_as_png()
+        image_array = np.frombuffer(Readlity, dtype=np.uint8)
+        screenshot = cv2.imdecode(image_array, cv2.IMREAD_COLOR)
+        cv2.imwrite(f"file_test.png", screenshot)
+        driver.terminate_app("com.ss.android.ugc.aweme")
+        driver.execute_script("mobile: shell", {
+            "command": "input",
+            "args": ["keyevent", "223"]
+        })
+        driver.quit()
+        return False
+    except Exception as e:
+        Readlity = driver.get_screenshot_as_png()
+        image_array = np.frombuffer(Readlity, dtype=np.uint8)
+        screenshot = cv2.imdecode(image_array, cv2.IMREAD_COLOR)
+        cv2.imwrite(f"succes_test.png", screenshot)
+        driver.terminate_app("com.ss.android.ugc.aweme")
+        driver.execute_script("mobile: shell", {
+            "command": "input",
+            "args": ["keyevent", "223"]
+        })
+        driver.quit()
+        return True
+
+
+def CycleRun():
+    start_interval = 60  # 初始间隔，单位秒（默认1分钟）
+    step = 60  # 每次递增多少秒（默认每次+1分钟）
+    max_interval = 7200  # 最大间隔（默认10分钟）
+    max_times = None  # 最大执行次数（None 表示无限）
+    """
+    递增间隔轮询通用函数
+    :param task_func: 每次执行的任务函数
+    :param start_interval: 起始间隔（秒）
+    :param step: 每次递增（秒）
+    :param max_interval: 最大间隔（秒）
+    :param max_times: 最大执行次数
+    """
+    interval = start_interval
+    count = 0
+
+    while True:
+        count += 1
+        print(f"\n=== 第 {count} 次执行任务 ===")
+        start = time.strftime("%Y-%m-%d %H:%M:%S", time.localtime())
+        print(f"[{start}] 正在执行任务...")
+        res = PermissionVerification()
+        if res == False:
+            print(f'无障碍权限已经消失，当前熄屏权限阈值为{interval / 60:.1f} 分钟')
+            break
+
+        # 达到最大次数退出
+        if interval >= max_interval:
+            print(f"达到最大时间，执行次数为:{count}，停止轮询。")
+            break
+        # 睡眠递增时间
+        print(f"下一次将在 {interval / 60} 分钟后执行。")
+        time.sleep(interval)
+
+        # 更新间隔
+        interval = interval + step
+
+if __name__ == '__main__':
+    CycleRun()

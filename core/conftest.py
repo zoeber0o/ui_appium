@@ -1,16 +1,10 @@
-import pytest
 from appium.options.ios import XCUITestOptions
 from appium import webdriver
-from selenium.webdriver.support.wait import WebDriverWait
-import allure
 from appium.options.android import UiAutomator2Options
-from core.GlobaContext import Context
 from parse.Devices_info import *
 from allure_commons._allure import attach
 from allure_commons.types import AttachmentType as attachment_type
 from parse.yamlcaseParse import Read_context_from_yaml
-from appium.webdriver.common.appiumby import AppiumBy
-from time import sleep
 from extend.Key_word import *
 
 #创建设备连接driver，存储到全局变量
@@ -59,7 +53,7 @@ def Get_FirstDriver():
             # 关闭appa
             driver.terminate_app(android_activity)
             # 清空app 数据
-            driver.execute_script("mobile: clearApp", {"appId": android_activity})
+            driver.execute_script("mobile: clearApp", {"appId": android_package})
             driver.quit()
     else:
         assert False,print(f"传入设备类型错误！当前传入的值：{device_type}")
@@ -81,6 +75,9 @@ def FixtureManagement(request):
     在这里统一解析为 {name: value}，确保核心执行器启动前已就绪。
     """
     fx_names = request.param or []
+    # 兼容多层嵌套列表：[[...]] / [[[...]]] 等
+    while isinstance(fx_names, (list, tuple)) and len(fx_names) == 1 and isinstance(fx_names[0], (list, tuple)):
+        fx_names = fx_names[0]
     resolved = {}
     for name in fx_names:
         if not name:
@@ -120,58 +117,38 @@ def IOSHomeSettingPage():
         wait.until(lambda x: x.find_element(AppiumBy.NAME,'设置')).click()
     yield driver
 
+#键盘页面前置动作
 @pytest.fixture(scope="function")
 def IOSKeyBoardPage():
     driver = getattr(Context, "driver")
     wait = WebDriverWait(driver, 10, 0.5)
+    key = KeyWord()
     try:
         wait.until(lambda x: x.find_element(AppiumBy.NAME,"列表"))
     except Exception:
         driver.activate_app("com.apple.reminders")
     sleep(1)
-    #唤起键盘
-    driver.execute_script("mobile: tap",{"x":195,"y":307})
+    try:
+        wait.until(lambda x: x.find_element(AppiumBy.NAME,'下一个键盘'))
+    except Exception:
+        #唤起键盘
+        driver.execute_script("mobile: tap",{"x":195,"y":307})
     sleep(1)
     try:
-        if KeyWord().screenshotsree('./parse/IOS_photos/keyboradFullAccessAllowedtitle.png',0.8): #判断是不是在允许完全访问状态
-            sleep(0.5)
-            driver.execute_script("mobile: tap", {"x": 305, "y": 488}) #点击去开启
-            sleep(0.5)
-            KeyWord().screenshotsree("./parse/IOS_photos/keyboradFullAccessAllowedpop.png", 0.8)  # 权限引导弹窗断言
-            sleep(0.5)
-            driver.execute_script("mobile: tap", {"x": 184, "y": 683}) #点击去设置
-            sleep(1)
-            try:
-                WebDriverWait(driver, 10, 1).until(lambda x: x.find_element(AppiumBy.NAME, "KEYBOARDS")).click() #判断是否跳转到正确的设置页
-            except TimeoutException:
-                driver.terminate_app("com.apple.Preferences") #杀掉设置页
-                driver.activate_app("com.apple.reminders") #唤起记事本
-                driver.execute_script("mobile: tap", {"x": 195, "y": 307}) #唤起键盘
-                sleep(0.5)
-                driver.execute_script("mobile: tap", {"x": 305, "y": 488}) #点击允许完全访问按钮
-                driver.execute_script("mobile: tap", {"x": 184, "y": 683}) #点击跳转到设置页
-                WebDriverWait(driver, 10, 1).until(lambda x: x.find_element(AppiumBy.NAME, "KEYBOARDS")).click() #点击键盘选项
-            WebDriverWait(driver, 10, 1).until(
-                lambda x: x.find_element(AppiumBy.XPATH, '//XCUIElementTypeSwitch[@name="允许完全访问"]')).click() #点击允许完全访问button
-            WebDriverWait(driver, 10, 1).until(lambda x: x.find_element(AppiumBy.NAME, "妙回输入法")).click() #点击返回按钮
-            driver.activate_app("com.apple.reminders")
-            sleep(1)
-            # 唤起键盘
-            driver.execute_script("mobile: tap", {"x": 195, "y": 307})
-        elif KeyWord().screenshotsree('./parse/IOS_photos/keyboradvippop.png',0.8):
-
+        if cont_screenshotsree(filepath= './parse/IOS_photos/keyboradFullAccessAllowedtitle.png',相似比例 = 0.6): #判断是不是在允许完全访问状态
             pass
-        elif KeyWord().screenshotsree('./parse/IOS_photos/keyboradjintai.png',0.8):
-            driver.execute_script("mobile: tap", {"x": 288, "y": 509})
+        elif cont_screenshotsree(filepath= './parse/IOS_photos/keyboradvippop.png',相似比例 =0.6):
+            driver.execute_script("mobile: tap",{"x":340,"y":553})
+            pass
+        elif cont_screenshotsree(filepath= './parse/IOS_photos/keyboradjintai.png',相似比例 =0.6):
             pass
         else:
             ed = wait.until(lambda x: x.find_element(AppiumBy.NAME,"下一个键盘"))
-            driver.execute_script("mobile: longPress",{"elementId": ed.id,"duration": 1})
+            driver.execute_script("mobile: touchAndHold",{"elementId": ed.id,"duration": 1})
             #Chatterly — 妙回输入法, 中文
             wait.until(lambda  x: x.find_element(AppiumBy.NAME,'Chatterly — 妙回输入法, 中文')).click()
     except Exception:
-        raise Exception
-
+        raise "键盘页面断言失败！"
     yield driver
 
 
@@ -191,4 +168,26 @@ def pytest_runtest_makereport(item,call):
 
 
 
+def cont_screenshotsree(**kwargs):
+    driver = getattr(Context, "driver")
+    Expectimg = cv2.imread(kwargs['filepath'])
+    Readlity = driver.get_screenshot_as_png()
+
+    image_array = np.fromstring(Readlity, dtype=np.uint8)
+    screenshot = cv2.imdecode(image_array, cv2.IMREAD_COLOR)
+
+    templaye = Expectimg
+    templaye_gray = cv2.cvtColor(templaye, cv2.COLOR_BGR2GRAY)
+    screenshot_gray = cv2.cvtColor(screenshot, cv2.COLOR_BGR2GRAY)
+
+    res = cv2.matchTemplate(screenshot_gray, templaye_gray, cv2.TM_CCOEFF_NORMED)
+    min_val, max_val, min_loc, max_loc = cv2.minMaxLoc(res)
+
+    threshold = float(kwargs['相似比例'])
+    if max_val > threshold:
+        del screenshot, screenshot_gray, templaye, templaye_gray, res
+        gc.collect()
+        return True
+    else:
+        return False
 

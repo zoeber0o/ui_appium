@@ -20,5 +20,16 @@ ID_home_setting: com.miaohui.smartkeyboard:id/iv_setting
 ID_set_about: com.miaohui.smartkeyboard:id/ll_about
 ID_about_user: com.miaohui.smartkeyboard:id/ll_user
 ID_about_back: com.miaohui.smartkeyboard:id/iv_back
-TEXT_title:  欢迎使用【妙回输入法】
+TEXT_title:  '欢迎使用【妙回输入法'
+TEXT_Birthdaytitle: '你的生日在哪一天呢'
+COORD_Swithyear: '{"fromX": 226, "fromY": 1152, "toX": 223, "toY": 932}'
+COORD_Swithmonth: '{"fromX": 541, "fromY": 1152, "toX": 541, "toY": 932}'
+COORD_Swithday: '{"fromX": 836, "fromY": 1152, "toX": 836, "toY": 932}'
+ID_age_year: 'com.miaohui.smartkeyboard:id/pvw_year'
+ID_age_month: 'com.miaohui.smartkeyboard:id/pvw_month'
+ID_age_day: 'com.miaohui.smartkeyboard:id/pvw_day'
+COORD_Swithtab2: '{"fromX": 840, "fromY": 1420, "toX": 240, "toY": 1420}'
+COORD_Swithtab3: '{"fromX": 840, "fromY": 1420, "toX": 240, "toY": 1420}'
 
+#截图路径
+FILE_VIP: './parse/Android_Photos/APP_VIP.png'
