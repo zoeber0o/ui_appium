@@ -53,7 +53,7 @@ NAME_nowClaim: "立即领取"
 
 
 #首页元素校验
-NAME_openweixin: "打开微信试试"
+NAME_openweixin: "main bottom openwechat"
 
 
 # 添加妙回输入法
@@ -77,7 +77,7 @@ NAME_selectmodel: "选择大模型"
 NAME_poefile: "心动模式"
 NAME_Screenshotreply: "截屏回复"
 NAME_Recruitment: "体验官招募"
-NAME_Openweixin: "打开微信试试"
+NAME_Openweixin: "main bottom openwechat"
 NAME_discounts: "立享优惠"
 NAME_toast: "微信 未安装"
 NAME_VIPageintoasst: "恢复购买成功"
@@ -101,7 +101,7 @@ NAME_porfileback: "vc back"
 NAME_porfiletitle: "心动模式"
 
 #截屏回复半弹窗
-NAME_alertScreentitle: "添加「妙回输入法」\n截屏回复快捷指令"
+NAME_alertScreentitle: "添加「✨妙回截屏回复」\n截屏回复快捷指令"
 NAME_nextbutton: "添加快捷指令"
 NAME_potos_0_title: "点击「设置」中的\n辅助功能"
 NAME_potos_1: "setting_screen_shortcut_0_zh"
@@ -112,11 +112,9 @@ NAME_potos_2_title: "开启「辅助触控」"
 NAME_potos_3: "setting_screen_shortcut_2_zh"
 XPATH_potos_3: '//XCUIElementTypeApplication[@name="妙回输入法"]/XCUIElementTypeWindow[1]/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[2]/XCUIElementTypeOther/XCUIElementTypeOther[1]/XCUIElementTypeTable/XCUIElementTypeCell'
 NAME_potos_4: "setting_screen_shortcut_3_zh"
-NAME_potos_4_title: "点击「自定义顶层菜单」"
+NAME_potos_4_title: "点击「轻点一下」"
 NAME_potos_5: "setting_screen_shortcut_4_zh"
-NAME_potos_5_title: "设置「个性化」小圆点"
-NAME_potos_6: "setting_screen_shortcut_5_zh"
-NAME_potos_6_title: "选择「妙回截屏回复」\n并选择「完成」"
+NAME_potos_5_title: "选择「✨妙回截屏回复」点击“完成”"
 NAME_title_end: "做的太棒啦！\n快去试试截屏回复功能吧～"
 NAME_opensetting: "打开设置"
 NAME_openweixin2: "打开微信试试"
@@ -338,11 +336,10 @@ photos_9keyboard: '/Users/huangjiacong/Desktop/Project_appuim/ios_miaohui_porjec
 
 
 #键盘组件
-CORRD_Polishing:  '{"x":287,"y":492}' #润色按钮
-CORRD_amendment:  '{"x":185,"y":490}' #帮回按钮
-CORRD_prefile: '{"x":349,"y":488}' #人设按钮
-CORRD_screenshot: '{"x":110,"y":488}' #截屏按钮
-CORRD_emoji: '{"x":83,"y":490}' #表情包按钮
+CORRD_Polishing:  '{"x":218,"y":492}' #润色按钮
+CORRD_amendment:  '{"x":154,"y":490}' #帮回按钮
+CORRD_screenshot: '{"x":320,"y":488}' #截屏按钮
+CORRD_emoji: '{"x":98,"y":490}' #表情包按钮
 CORRD_setlist: '{"x":28,"y":489}' #更多设置按钮
 CORRD_backboard: '{"x":247,"y":484}'  #返回键盘按钮
 CORRD_paseropen: '{"x":298,"y":573}' #去开启 粘贴按钮

@@ -589,3 +589,7 @@ class KeyWord():
                 return True
             else:
                 return False
+
+if __name__ == '__main__':
+    key = KeyWord()
+    key.del_VIP()

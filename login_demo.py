@@ -11,7 +11,7 @@ import cv2
 import numpy as np
 
 # os.system("pmset displaysleepnow")
-# sleep(1800)
+# sleep(3600)
 # os.system("caffeinate -u -t 1")
 # print('1')
 options = UiAutomator2Options()
@@ -31,4 +31,4 @@ driver = webdriver.Remote(url, options=options)
 wait = WebDriverWait(driver, 10, 0.5)
 sleep(10)
 driver.quit()
-# os.system("pmset displaysleepnow")
+os.system("pmset displaysleepnow")
