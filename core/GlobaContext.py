@@ -15,5 +15,3 @@ class g_context(object): #类的继承
         return self._dic
 
 
-class Context:
-    pass
